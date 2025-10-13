@@ -14,4 +14,4 @@ https://gilded-stroopwafel-ebfacc.netlify.app
 - Use of `:hover` to create transition between two images 
 
 ## 📦 Next Steps  
-- [ ] Make mobile friendly (currently uses :hover to releval gifs, which doesn't work for mobile devices)
+- [ ] Make mobile friendly (currently uses `:hover` to releval gifs, which doesn't work for mobile devices)
